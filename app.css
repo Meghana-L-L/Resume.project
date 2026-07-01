@@ -1,0 +1,211 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#ececec;
+}
+
+.container{
+    width:95%;
+    max-width:1400px;
+    margin:20px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.3);
+}
+
+/* ================= HEADER ================= */
+
+.topHeader{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+.logoBox{
+    width:120px;
+    text-align:center;
+}
+
+.collegeLogo{
+    width:80px;
+    height:80px;
+    object-fit:cover;
+    border-radius:5px;
+    border:1px solid #999;
+}
+
+.collegeDetails{
+    flex:1;
+    text-align:center;
+}
+
+.collegeDetails h1{
+    color:#172B8B;
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+.collegeDetails h3{
+    color:#000;
+    font-size:22px;
+    margin-bottom:8px;
+}
+
+.collegeDetails p{
+    font-size:15px;
+    color:#333;
+    line-height:25px;
+}
+
+hr{
+    margin:20px 0;
+}
+
+/* ================= RESUME BAR ================= */
+
+.resumeBar{
+    background:#173F97;
+    color:white;
+    text-align:center;
+    padding:12px;
+    font-size:22px;
+    border-radius:4px;
+    margin-bottom:15px;
+}
+
+.resumeBar h2{
+    font-size:28px;
+}
+
+/* ================= MAIN SECTION ================= */
+
+.mainSection{
+    display:flex;
+    gap:20px;
+}
+
+/* LEFT PANEL */
+
+.leftPanel{
+    width:35%;
+    background:#214E4D;
+    color:white;
+    padding:20px;
+    border-radius:8px;
+}
+
+.profileImage{
+    width:150px;
+    height:180px;
+    display:block;
+    margin:0 auto 20px;
+    border-radius:8px;
+    object-fit:cover;
+    border:3px solid white;
+}
+
+.leftPanel h3{
+    background:white;
+    color:#214E4D;
+    text-align:center;
+    padding:8px;
+    margin:20px 0 15px;
+    border-radius:5px;
+}
+
+.leftPanel p{
+    margin-bottom:8px;
+    line-height:24px;
+}
+
+.leftPanel ul{
+    margin-left:20px;
+}
+
+.leftPanel li{
+    margin-bottom:8px;
+}
+
+/* RIGHT PANEL */
+
+.rightPanel{
+    width:65%;
+    padding:10px;
+}
+
+.rightPanel h1{
+    color:#173F97;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.rightPanel h3{
+    color:#214E4D;
+    margin:20px 0 10px;
+}
+
+.rightPanel p{
+    line-height:28px;
+    text-align:justify;
+}
+
+/* TABLE */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+}
+
+table th{
+    background:#173F97;
+    color:white;
+    padding:10px;
+}
+
+table td{
+    border:1px solid #777;
+    padding:10px;
+}
+
+ol{
+    margin-left:25px;
+}
+
+ol li{
+    margin-bottom:8px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+.mainSection{
+    flex-direction:column;
+}
+
+.leftPanel,
+.rightPanel{
+    width:100%;
+}
+
+.topHeader{
+    flex-direction:column;
+}
+
+.collegeDetails h1{
+    font-size:28px;
+}
+
+.collegeLogo{
+    margin:10px 0;
+}
+
+}
